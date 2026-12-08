@@ -495,18 +495,10 @@ AI-generated observations may not identify the exact underlying cause of a probl
 ---
 
 <div align="center">
-
-### 🏠 GharDoc AI
-
-**Scan, Diagnose, and Fix!**
-
-*Making home maintenance smarter, simpler, and more accessible.*
+  
+## 👥 Team
+**Huma Nisar**, **Kaneez Fatima**, **Amina**
 
 </div>
----
-## 👥 Team
 
-**Huma Nisar** ,   
-**Kaneez Fatima** ,   
-**Amina**
----
+
