@@ -1,0 +1,19 @@
+id,kaam,unit,min_rs,max_rs,shehar,tareekh,sources,Materials,verification_status,review_note
+R01,Seelan wali deewar ka treatment (chemical / waterproof coat),per sq ft,20,80,Lahore,15/11/26,Ultra Chemicals ,Pro Seal,verified,Original Lahore rate verified
+R02,Chhat ki waterproofing / seelan ka ilaj,per sq ft,20,140,Lahore,15/11/26,Ultra Chemicals ,Pro PU Selent,verified,Original Lahore rate verified
+R03,Plaster ki marammat,per sq ft,30,90,Lahore,15/11/26,Ultra Chemicals ,Pro Powder,verified,Original Lahore rate verified
+R04,Hairline daraar bharna (filler / putty),per ft,400,2230,Lahore,15/11/26,Ultra Chemicals ,Pro Repair Material,verified,Original Lahore rate verified
+R05,Gehri daraar ki repair (epoxy / injection - engineer ke mashwaray se),per ft,300,3000,Lahore,15/11/26,Ultra Chemicals ,Pro PU Injection,verified,Original Lahore rate verified
+R06,Deewar par putty + paint,per sq ft,20,120,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R07,Kamre ka mukammal paint,per room,40,140,Lahore,15/11/26,Ultra Chemicals ,,verified,Original Lahore rate verified
+R08,Pipe leak ki marammat,per kaam,4000,10000,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R09,Bathroom ki leakage ka hal,per kaam,20,140,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R10,Pani ki tanki ki leakage,per kaam,30,850,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R11,Mistri ki dihari,per din,2000,3000,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R12,Mazdoor ki dihari,per din,1200,1800,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R13,Painter ki dihari,per din,1500,3000,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R14,Tile / grout ki marammat,per sq ft,30,150,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R15,Plaster dobara karna (poori deewar),per sq ft,70,140,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R16,Nali / drain ki leakage,per kaam,40,160,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R17,Chhat ki daraar bharna,per ft,20,150,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified
+R18,Deewar ka damp proof course / injection,per ft,60,1200,Lahore,,Ultra Chemicals ,,verified,Original Lahore rate verified

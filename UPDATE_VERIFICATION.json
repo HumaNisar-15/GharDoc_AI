@@ -1,0 +1,8 @@
+{
+  "python_syntax_files_passed": 20,
+  "python_syntax_passed": true,
+  "full_pytest_run_this_update": "BLOCKED: missing Streamlit/arabic-reshaper; package installation blocked by network DNS",
+  "windows_11_execution": "NOT VERIFIED",
+  "live_gemini": "NOT VERIFIED; user must revoke exposed key and configure a new private key locally",
+  "historical_test_report": "46 passed on the supplied prior release; not a fresh run of this modified package"
+}

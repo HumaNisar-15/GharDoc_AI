@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ultra_seal",
+    "name": "Ultra Seal",
+    "subtitle": "Elastomeric Cementitious Coating",
+    "catalogue_pages": [
+      2,
+      3
+    ],
+    "description": "Two-part acrylic polymer modified cementitious coating supplied in pre-packaged form. Mixed on site with a slow-speed drill and mixing paddle, applied by brush, roller, trowel, or spray to form a slightly granular, flexible waterproof coating.",
+    "applications": [
+      "Roofs and shell roofs",
+      "Roof gardening waterproofing",
+      "Basements",
+      "Water tanks and reservoirs (harmless for food storage tanks)",
+      "Swimming pools and water treatment plants",
+      "Canal lining",
+      "Dead walls",
+      "Wooden structures and plywood"
+    ],
+    "suitable_surfaces": [
+      "Concrete",
+      "Wood",
+      "Plywood",
+      "Brick",
+      "Block work",
+      "Masonry"
+    ],
+    "issue_matches": [
+      "dampness",
+      "roof_leakage",
+      "seepage",
+      "bathroom_leakage",
+      "wall_dampness",
+      "water_tank_leak"
+    ],
+    "pack_sizes": [
+      {
+        "label": "16 kg kit (11 kg powder + 5 L liquid)",
+        "qty": 16.0,
+        "unit": "kg"
+      }
+    ],
+    "coverage_text": "12-15 m2 per 16 kg kit at 1 mm thickness (approx. 129-161 sq ft per 16 kg kit)",
+    "coverage_calculable": true,
+    "coverage_basis": "PDF pp. 2–3: 12–15 m² per 16 kg kit at 1 mm system thickness, approximately 129.17–161.46 sq ft. Generally two applications achieve the stated thickness. No arbitrary coat multiplier; actual coverage is lower with substrate losses and wastage.",
+    "coverage_sqft_per_pack_min": 129.17,
+    "coverage_sqft_per_pack_max": 161.46,
+    "default_pack_kg": 16.0,
+    "supports_coats": false,
+    "recommended_coats": 2,
+    "mixing_instructions": "Pour liquid polymer (5 L) into a clean drum (min. 25 L). Gradually add powder component (11 kg) while mixing with a slow-speed drill and approved paddle for 3 to 5 minutes until a lump-free slurry is obtained.",
+    "application_method": "Clean substrate free of oil, laitance, grease, dirt; repair large cracks/blowholes with repair mortar. Pre-dampen substrate with water. Apply with soft bristle brush (120-200 mm), roller (trowel finish), or spray to min. 1 mm wet film thickness. Wait min. 5 hours at 20 C (or 3 hours at 35 C) before 2nd coat. Pre-dampen again before the second application.",
+    "technical_specs": {
+      "Pot Life at 20 C": "1 hour",
+      "Pot Life at 35 C": "30 minutes",
+      "Colors": "Grey & White",
+      "Mixed Density": "1750 kg/m3",
+      "Minimum Application Temperature": "5 C",
+      "Minimum Dry Film Thickness": "1 mm (generally achieved in 2 coats)"
+    },
+    "precautions_limitations": "Powder is irritating to eyes, respiratory system, and skin; mixed material is highly alkaline—wear gloves, eye protection, and respiratory protection. Non-flammable. Do not apply below 5 C and falling, when rainfall is imminent, or to moving water. Clean tools immediately with water.",
+    "storage_shelf_life": "12 months in unopened packs stored below 35 C in a shaded environment. Do not allow liquid component to freeze.",
+    "data_flags": []
+  },
+  {
+    "id": "ultra_seal_flex",
+    "name": "Ultra Seal Flex",
+    "subtitle": "High Elastomeric Waterproofing System",
+    "catalogue_pages": [
+      4,
+      5
+    ],
+    "description": "Single-component, water-based modified acrylic/synthetic rubber emulsion. Contains no bitumen or coal tar, non-staining on marble/ceramic tiles/grouts, >500% elongation, seamless, non-flammable, and non-toxic.",
+    "applications": [
+      "Roofs and concrete shell roofs (light foot traffic)",
+      "Precast slab structures",
+      "Plaster, brick, and masonry waterproofing",
+      "Fiber sheet, asbestos, plywood, and pre-fabricated metallic structures",
+      "Areas requiring detailing work and crack bridging up to 2 mm"
+    ],
+    "suitable_surfaces": [
+      "Plaster",
+      "Concrete",
+      "Porous stone",
+      "Brick",
+      "Masonry",
+      "Fiber sheet",
+      "Asbestos",
+      "Plywood",
+      "Metallic structures"
+    ],
+    "issue_matches": [
+      "dampness",
+      "roof_leakage",
+      "seepage",
+      "hairline_crack",
+      "water_cracks",
+      "wall_dampness",
+      "bathroom_leakage"
+    ],
+    "pack_sizes": [
+      {
+        "label": "16 kg pack",
+        "qty": 16.0,
+        "unit": "kg"
+      }
+    ],
+    "coverage_text": "10-12 sq ft/kg or 120-150 sq ft per 16 kg pack at 1 mm thickness",
+    "coverage_calculable": false,
+    "coverage_basis": "PDF p. 5 prints 10–12 sq ft/kg and 120–150 sq ft per 16 kg pack. The first implies 160–192 sq ft per pack, so these figures conflict. Manufacturer confirmation is required before quantity calculation.",
+    "coverage_sqft_per_pack_min": null,
+    "coverage_sqft_per_pack_max": null,
+    "default_pack_kg": 16.0,
+    "supports_coats": false,
+    "recommended_coats": 2,
+    "mixing_instructions": "Single-component ready-to-use emulsion; stir well before use. No mixing ratio specified.",
+    "application_method": "Clean surface free of oil, laitance, grease, dirt; repair blowholes/cracks with repair mortar. Apply with soft bristle brush or trowel to min. 1 mm wet film thickness. Cure 1st coat min. 3 hours at 20 C (or 2 hours at 35 C) before 2nd coat (min. 0.5 mm).",
+    "technical_specs": {
+      "Color": "White",
+      "Packing": "16 kg",
+      "Solids (by vol.)": "59%",
+      "Drying Time": "1-2 hours (roofing applications)",
+      "Dry Film Thickness": "0.8 to 1.0 mm",
+      "Elongation (ASTM D412)": "527% normal",
+      "Tensile Strength": "7.79 N/mm2",
+      "Crack Bridging (ASTM C836)": "2 mm - No Cracks",
+      "Water Vapour Transmission (ASTM E96)": "116.82 g/m2 per 24 hours",
+      "Water Penetration (DIN 1048 Pt 5)": "No Penetration"
+    },
+    "precautions_limitations": "Water-based, non-flammable, low toxicity; avoid skin/eye contact and ventilate confined spaces. Do not apply below 5 C and falling, when rainfall is imminent, or to moving water. Clean tools immediately with water.",
+    "storage_shelf_life": "CONFLICT IN CATALOGUE: Table on page 4 states '2 years in unopened pack', while Storage section on page 4 states 'twelve months for unopened packs, stored below 35 C in a shaded environment'.",
+    "data_flags": [
+      "Shelf life conflict on page 4: Technical table lists '2 years in unopened pack' whereas Storage section lists '12 months'.",
+      "Page 5 coverage conflict: 10–12 sq ft/kg implies 160–192 sq ft per 16 kg, but the same page prints 120–150 sq ft per 16 kg. Calculation disabled."
+    ]
+  },
+  {
+    "id": "ultra_pu_flex",
+    "name": "Ultra PU Flex",
+    "subtitle": "Water Based UV Resistant Elastomeric PU Liquid Membrane",
+    "catalogue_pages": [
+      6,
+      7
+    ],
+    "description": "High-solids (>80%), water-based, cold-applied, single-component elastomeric PU liquid membrane. UV resistant (White SRI 109 for cooling/energy saving), seamless monolithic membrane, applicable on moist surfaces.",
+    "applications": [
+      "Roofs, terraces, and balconies (including sloped, foot-traffic, and corrugated roofs)",
+      "Podium waterproofing",
+      "Refurbishment of APP / SBS / TarFelt roofs",
+      "Gutter waterproofing",
+      "Gypsum and cement boards, masonry, and metal surfaces"
+    ],
+    "suitable_surfaces": [
+      "Concrete",
+      "Masonry",
+      "Metal",
+      "Gypsum board",
+      "Cement board",
+      "APP/SBS/TarFelt roofs"
+    ],
+    "issue_matches": [
+      "roof_leakage",
+      "seepage",
+      "water_cracks",
+      "hairline_crack",
+      "dampness"
+    ],
+    "pack_sizes": [
+      {
+        "label": "5 kg bucket",
+        "qty": 5.0,
+        "unit": "kg"
+      },
+      {
+        "label": "15 kg bucket",
+        "qty": 15.0,
+        "unit": "kg"
+      }
+    ],
+    "coverage_text": "PDF p. 6: 1.85 kg/m² at 1.0 mm DFT; 2.20 kg/m² at 1.2 mm DFT. Calculator uses 1.2 mm DFT: 73.39 sq ft per 15 kg bucket (topcoat only).",
+    "coverage_calculable": true,
+    "coverage_basis": "PDF p. 6: 15 kg / 2.20 kg/m² × 10.7639 = 73.39 sq ft at 1.2 mm DFT. The 1.0 mm figure is a different thickness, not an uncertainty range. Topcoat-only theoretical estimate; primer quantity and wastage are not included because primer accounting differs between p. 6 and p. 7.",
+    "coverage_sqft_per_pack_min": 73.3902272727,
+    "coverage_sqft_per_pack_max": 73.3902272727,
+    "default_pack_kg": 15.0,
+    "supports_coats": false,
+    "recommended_coats": 2,
+    "mixing_instructions": "Stir by hand first if slight settlement exists, then mix with a slow-speed mixer and paddle to a homogenous mix; let entrapped air escape. For primer coat only: dilute 1:1 with water (400 g/m2).",
+    "application_method": "Slightly dampen the surface without standing water. Primer: dilute 1:1 with water at 400 g/m²; allow to touch dry. Page 7 specifies two coats at 1 kg/m² per coat for 1200 micron DFT, or 0.825 kg/m² per coat for 1000 microns. Optional 45 GSM geotextile/fiberglass mesh while tacky. Dry 10–12 hours between coats. Heavy-duty areas: third coat at 1 kg/m². Further work after 36 hours; ponding test after 7 days. These coat totals differ from p. 6 theoretical coverage; confirm primer accounting with manufacturer.",
+    "technical_specs": {
+      "Colors": "White / Grey / Terracotta (Black on order)",
+      "Solid Content": "> 80%",
+      "Service Temp Range": "-20 C to 100 C",
+      "Touch Dry Time": "~30 minutes",
+      "Full Cure Time": "7 days",
+      "Solar Reflective Index (White)": "109",
+      "Specific Gravity @ 30 C": "1.5 +/- 0.03",
+      "Tensile Strength (ASTM D2370)": "1.40 +/- 0.2 MPa (2.0 +/- 0.2 w/ fabric)",
+      "Adhesion Pull-off (ASTM D4541)": "1.50 MPa",
+      "Crack Bridging (ASTM C836)": "No cracking"
+    },
+    "precautions_limitations": "Water dilution only for primer. Wear eye/skin protection and avoid vapor inhalation. Apply above 5°C. No movement until ponding testing is completed and the area protected as specified. Consult Ultra Technical Team for DTM primer on metal roofs.",
+    "storage_shelf_life": "12 months in original unopened sealed condition; store in a cool, dry place under shed away from heat.",
+    "data_flags": [
+      "Calculated coverage note: ~87 sq ft per 15 kg bucket is calculated from the printed 1.85-2.20 kg/m2 theoretical coverage, not directly printed in sq ft.",
+      "Page 6 thickness-specific consumption differs from page 7 coat totals. Calculated 73.39–87 sq ft per 15 kg is theoretical; calculator uses p. 6 at 1.2 mm and excludes separately specified primer."
+    ]
+  },
+  {
+    "id": "ultra_weather_guard",
+    "name": "Ultra Weather-Guard",
+    "subtitle": "Siloxane Penetrating Water Repellent",
+    "catalogue_pages": [
+      8,
+      9
+    ],
+    "description": "Siloxane-based clear penetrating water repellent sealer for masonry and concrete surfaces. Penetrates deep into pores and reacts chemically to block water and salt intrusion while preserving natural appearance and breathability.",
+    "applications": [
+      "Exterior concrete and masonry block walls",
+      "Brick facings and clay brick",
+      "Natural stone, stucco, and architectural concrete",
+      "Pre-cast concrete, exposed aggregate, and chimney columns",
+      "Efflorescence and freeze/thaw protection"
+    ],
+    "suitable_surfaces": [
+      "Concrete",
+      "Masonry block",
+      "Natural stone",
+      "Brick",
+      "Clay brick",
+      "Stucco",
+      "Pre-cast concrete"
+    ],
+    "issue_matches": [
+      "dampness",
+      "seepage",
+      "wall_dampness"
+    ],
+    "pack_sizes": [
+      {
+        "label": "30 L container",
+        "qty": 30.0,
+        "unit": "L"
+      },
+      {
+        "label": "210 L drum",
+        "qty": 210.0,
+        "unit": "L"
+      }
+    ],
+    "coverage_text": "100-150 sq ft (unit not explicitly printed next to sq ft) / 2.4-3.7 m2 per liter",
+    "coverage_calculable": false,
+    "coverage_basis": "PDF p. 8 prints 100–150 sq ft without a volume denominator, alongside 2.4–3.7 m²/L. Their equivalence cannot be verified; calculation disabled.",
+    "coverage_sqft_per_pack_min": null,
+    "coverage_sqft_per_pack_max": null,
+    "default_pack_kg": null,
+    "supports_coats": false,
+    "recommended_coats": 1,
+    "mixing_instructions": "Ready to use; no pre-mixing or dilution necessary or permissible.",
+    "application_method": "Clean dry or slightly damp (non-saturated) surface; remove existing membranes; protect glass and metal. Apply directly from container using low-pressure sprayer, brush, or roller in one application of two wet-on-wet passes within 15 minutes.",
+    "technical_specs": {
+      "Active Ingredient": "Siloxane",
+      "Flash Point": "112 F (44 C)",
+      "ASTM C-67 Water Absorption": "0.250%",
+      "Drying Time": "4-6 hours",
+      "Traffic": "6-8 hours",
+      "V.O.C.": "760 lb (as printed; unit unclear)"
+    },
+    "precautions_limitations": "COMBUSTIBLE—keep away from open flame. Do not use over membrane-forming sealers. Masonry temperature must be above 4 C (40 F). New concrete/masonry must cure min. 14 days. Ventilate confined areas. Clean tools with Ultra Solvent Xylene, toluene, or similar spirits. No traffic until cured and dry; install joint materials before application.",
+    "storage_shelf_life": "1 year in original unopened package; store in shaded areas away from direct sunlight.",
+    "data_flags": [
+      "Page 8: 100-150 sq ft has no volume denominator; equivalence to 2.4–3.7 m²/L is unclear. Manufacturer confirmation required."
+    ]
+  },
+  {
+    "id": "ultra_membrane_seal",
+    "name": "Ultra Membrane Seal",
+    "subtitle": "Two Component Flexible Coating",
+    "catalogue_pages": [
+      10,
+      11
+    ],
+    "description": "Two-component flexible waterproofing and protective coating composed of Portland cement, graded aggregates, additives, and acrylic emulsion polymer binder. Forms a hard, flexible film resisting standing water while allowing entrapped moisture to escape.",
+    "applications": [
+      "Shell roofs, precast roofs, and tile roofs",
+      "Basements and cast-in-place/precast concrete",
+      "Potable water tanks and wastewater treatment plants",
+      "Backing for marble, tile, and granite to prevent water ingress and staining",
+      "Corrosion protection for exposed steel rebars",
+      "Alternative to geo-membrane / bitumen membrane"
+    ],
+    "suitable_surfaces": [
+      "Concrete",
+      "Masonry",
+      "Precast concrete",
+      "Marble/tile/granite backing",
+      "Steel rebar"
+    ],
+    "issue_matches": [
+      "roof_leakage",
+      "dampness",
+      "seepage",
+      "bathroom_leakage",
+      "water_cracks",
+      "water_tank_leak"
+    ],
+    "pack_sizes": [
+      {
+        "label": "15 kg kit (10 kg powder + 5 kg liquid)",
+        "qty": 15.0,
+        "unit": "kg"
+      }
+    ],
+    "coverage_text": "5.33-6.67 sq ft/kg at 1.2-2 mm thickness (80-100 sq ft per 15 kg kit)",
+    "coverage_calculable": true,
+    "coverage_basis": "PDF p. 10: 5.33–6.67 sq ft/kg for 1.2–2 mm thickness; 15 kg kit covers about 79.95–100.05 sq ft. A second application is conditional, not a universal two-coat requirement. No coat multiplier; substrate and wastage reduce actual yield.",
+    "coverage_sqft_per_pack_min": 79.95,
+    "coverage_sqft_per_pack_max": 100.05,
+    "default_pack_kg": 15.0,
+    "supports_coats": false,
+    "recommended_coats": null,
+    "mixing_instructions": "Mix the 5 kg liquid and 10 kg powder with a slow-speed drill until lump-free. Use a clean vessel large enough for the full 15 kg kit plus mixing headspace. The catalogue vessel instruction of at least 5 L requires clarification: at 1.75 kg/L, the mixed kit is about 8.57 L.",
+    "application_method": "Clean sound substrate; cut out and repair cracks/voids >1 mm with polymer-modified repair mortar. Pre-dampen surface. Apply with soft bristle brush (120-200 mm), roller, or spray. Cure 1st coat min. 5 hours at 20-35 C before 2nd coat (pre-wet again if dried >2 hours).",
+    "technical_specs": {
+      "Pot Life at 20 C": "1 hour",
+      "Density": "1.75 kg/L",
+      "Crack Bridging": "Up to 2 mm (Passed)",
+      "Adhesion (ASTM D4541)": "2 to 3 N/mm2",
+      "Hardness Shore A": "> 83",
+      "Flexural Strength (28d)": "10 N/mm2",
+      "Tensile Strength (14d)": "4 N/mm2",
+      "Elongation at Break (28d)": "200%"
+    },
+    "precautions_limitations": "Irritating to eyes, respiratory system, and skin; mixed slurry is highly alkaline—wear PPE. Do not apply to unsound/dirty surfaces, in rain, on frozen/frost surfaces, or below 4 C.",
+    "storage_shelf_life": "Up to 12 months in covered, dry, shaded area away from direct sunlight, UV, heat, and extreme temperatures.",
+    "data_flags": [
+      "PDF p. 10 mixing-vessel minimum of 5 L is insufficient for the whole 15 kg kit at stated 1.75 kg/L density. Use a sufficiently large vessel."
+    ]
+  },
+  {
+    "id": "ultra_bitumen_emulsion",
+    "name": "Ultra Bitumen Emulsion",
+    "subtitle": "Bitumen Modified Emulsion Protective Coating",
+    "catalogue_pages": [
+      12
+    ],
+    "description": "Dark brown water-emulsified bitumen protective coating that dries to a black, tough, flexible waterproof film resistant to water passage and vibration transmission.",
+    "applications": [
+      "Waterproofer for walls and floors",
+      "Waterproofer for concrete and masonry",
+      "Protective coating for below-ground concrete",
+      "Curing membrane for concrete (ASTM C 309-63 at 2 m2/L)",
+      "Bond breaker for structural work"
+    ],
+    "suitable_surfaces": [
+      "Concrete",
+      "Masonry",
+      "Steel",
+      "Wood",
+      "Cork"
+    ],
+    "issue_matches": [
+      "dampness",
+      "seepage",
+      "wall_dampness",
+      "bathroom_leakage"
+    ],
+    "pack_sizes": [
+      {
+        "label": "15 kg pack",
+        "qty": 15.0,
+        "unit": "kg"
+      },
+      {
+        "label": "30 kg pack",
+        "qty": 30.0,
+        "unit": "kg"
+      },
+      {
+        "label": "218 kg drum",
+        "qty": 218.0,
+        "unit": "kg"
+      }
+    ],
+    "coverage_text": "1.5 to 3.5 m2/L (packs are sold in kg: 15 kg, 30 kg, 218 kg; density not stated)",
+    "coverage_calculable": false,
+    "coverage_basis": "Coverage is printed as 1.5-3.5 m2/L while packaging is in kg (15 kg, 30 kg, 218 kg) with no density provided. Quantity calculation is disabled to avoid guessing kg-to-liter conversion. Coverage describes the specified thickness/system, not each additional coat. No arbitrary coat multiplier is applied. Actual yield varies with substrate and wastage.",
+    "coverage_sqft_per_pack_min": null,
+    "coverage_sqft_per_pack_max": null,
+    "default_pack_kg": null,
+    "supports_coats": false,
+    "recommended_coats": null,
+    "mixing_instructions": "No mixing instructions stated in the catalogue.",
+    "application_method": "Clean sound surface free of oil, tar, grease, wax, dirt. Apply 1-3 coats by brush, broom, or squeegee; allow min. 2 hours between coats. If receiving a screed, blind the 2nd coat with clean dry sharp sand immediately and brush off excess when dry.",
+    "technical_specs": {
+      "Bitumen Content": "60%",
+      "Time Between Coats": "Min. 2 hours",
+      "Application Temperature": "5 C to 50 C",
+      "Chemical Resistance": "Excellent (sea water, alkalies, dilute acids)"
+    },
+    "precautions_limitations": "Wear protective clothing, gloves and eye/face protection; bituminous material can have irreversible skin effects. Clean wet tools with water, dry material with Ultra Solvent 100. Fire wording is unclear: obtain current manufacturer SDS and keep away from ignition sources.",
+    "storage_shelf_life": "1 year in unopened packs stored below 25 C in a shaded environment.",
+    "data_flags": [
+      "PDF p. 12 fire wording is malformed/unclear. Solvent free does not prove non-flammable. Confirm product flammability with current SDS; Ultra Solvent 100 is identified as flammable.",
+      "Coverage is 1.5–3.5 m²/L; packs are 15/30/218 kg and density is not stated. No kg-to-L conversion is assumed."
+    ]
+  },
+  {
+    "id": "ultra_swelling_bar",
+    "name": "Ultra Swelling Bar",
+    "subtitle": "High Performance Hydrophilic Rubber Swelling Bar",
+    "catalogue_pages": [
+      13
+    ],
+    "description": "Bentonite-free, high-performance polymer-modified hydrophilic rubber waterstop strip. Expands on contact with water (>=200% volume) to form a positive compression seal in concrete construction and contraction joints.",
+    "applications": [
+      "Construction and contraction joints in concrete",
+      "Foundation walls, slabs, and slabs-on-grade",
+      "Precast wall panels, basements, and water tanks",
+      "Manholes, pipe connections, box culverts, wells, and dams"
+    ],
+    "suitable_surfaces": [
+      "Concrete joints",
+      "Precast concrete"
+    ],
+    "issue_matches": [
+      "concrete_construction_joint",
+      "pipe_penetration_joint"
+    ],
+    "pack_sizes": [
+      {
+        "label": "Strip sizes: 5 mm x 20 mm or 10 mm x 20 mm (roll length Not available)",
+        "qty": null,
+        "unit": "strip"
+      }
+    ],
+    "coverage_text": "Not available (linear joint product; roll length not printed in catalogue)",
+    "coverage_calculable": false,
+    "coverage_basis": "Coverage and roll length are not provided in the catalogue. Coverage describes the specified thickness/system, not each additional coat. No arbitrary coat multiplier is applied. Actual yield varies with substrate and wastage.",
+    "coverage_sqft_per_pack_min": null,
+    "coverage_sqft_per_pack_max": null,
+    "default_pack_kg": null,
+    "supports_coats": false,
+    "recommended_coats": 1,
+    "mixing_instructions": "Not applicable (pre-formed solid rubber strip).",
+    "application_method": "Install on sound, clean concrete joint substrate using hydrophilic adhesive or masonry nails at approx. 300 mm centers (or in a cast groove). Protect from heavy rain/immersion before concrete pour; if premature swelling occurs, dry completely before pouring.",
+    "technical_specs": {
+      "Colors": "Black, Blue, or Red",
+      "Service Temp Range": "-30 C to 70 C",
+      "Shore A Hardness": "40-50",
+      "Expansion Volume (Fresh Water)": ">= 200%",
+      "Hydrostatic Pressure Resistance": "> 50 m (5 bars)",
+      "Strip Sizes": "5 mm x 20 mm; 10 mm x 20 mm"
+    },
+    "precautions_limitations": "No known hazards during normal use; refer to MSDS. Heavy rain or prolonged immersion before concrete pour causes premature swelling.",
+    "storage_shelf_life": "Not available",
+    "data_flags": [
+      "Coverage and roll/pack length are missing in the catalogue (page 13)."
+    ]
+  },
+  {
+    "id": "ultra_thermoshield",
+    "name": "Ultra Thermoshield",
+    "subtitle": "Polyurethane Based Coating for Steel/Cementitious Surface",
+    "catalogue_pages": [
+      14
+    ],
+    "description": "Single-component aromatic isocyanate-cured polyurethane coating for waterproofing and external insulation. The manufacturer claims up to 15°C temperature difference and 20–30% energy savings; these are not guarantees.",
+    "applications": [
+      "Roof heat insulation and waterproofing",
+      "Metal and concrete surfaces",
+      "External insulation of plastic, fiber, and PVC water tanks (not potable-water-contact lining)",
+      "Insulation of PVC and fiber sheets"
+    ],
+    "suitable_surfaces": [
+      "Concrete",
+      "Steel / Metal",
+      "Plastic",
+      "Fiber sheets",
+      "PVC"
+    ],
+    "issue_matches": [
+      "roof_leakage",
+      "dampness"
+    ],
+    "pack_sizes": [
+      {
+        "label": "5 kg bucket",
+        "qty": 5.0,
+        "unit": "kg"
+      },
+      {
+        "label": "15 kg bucket",
+        "qty": 15.0,
+        "unit": "kg"
+      }
+    ],
+    "coverage_text": "4.8–7.25 m²/L; nominal density 1.3 kg/L, printed notation 1.3+0.1 g/cm³. Theoretical 15 kg bucket estimate: 553.57–900.44 sq ft (80–100 micron DFT).",
+    "coverage_calculable": true,
+    "coverage_basis": "PDF p. 14: pack kg / density kg/L × coverage m²/L × 10.7639. Lower bound uses 1.4 kg/L and 4.8 m²/L; upper bound uses nominal 1.3 kg/L and 7.25 m²/L. Printed density is 1.3+0.1; tolerance interpretation must be confirmed. Theoretical DFT-based planning estimate only, with no coat multiplier or wastage allowance.",
+    "coverage_sqft_per_pack_min": 553.572,
+    "coverage_sqft_per_pack_max": 900.4416346153845,
+    "default_pack_kg": 15.0,
+    "supports_coats": false,
+    "recommended_coats": null,
+    "mixing_instructions": "Not available (single-component coating).",
+    "application_method": "Clean dry surface free of salts, oil, grease, rust, and loose material. Apply by air/airless spray, brush, or roller at surface temp 10-40 C to 80-100 micron DFT. Recoat interval: min. 16 hours, max. 7 days at 20 C.",
+    "technical_specs": {
+      "Finish": "Flat - Semi flat",
+      "Color": "White",
+      "Solids by Volume": "53 +/- 5%",
+      "Specific Gravity": "1.3+0.1 g/cm3 (as printed; tolerance notation requires confirmation)",
+      "Flash Point": "30 C",
+      "Recommended DFT": "80-100 microns",
+      "Touch Dry / Hard Dry / Full Cure": "3 hrs / 24 hrs / 7 days @ 20 C",
+      "Pot Life": "5 hrs @ 20 C",
+      "Thermal Resistance": "Max. 120 C (dry exposure)"
+    },
+    "precautions_limitations": "Contains flammable solvents (flash point 30 C)—keep away from sparks and open flames. Avoid inhalation of mist/vapor and skin/eye contact.",
+    "storage_shelf_life": "12 months in original unopened sealed containers; store in dry, cool condition away from heat and ignition sources.",
+    "data_flags": [
+      "PDF p. 14 density is printed as 1.3+0.1, not an unambiguous ± tolerance. Calculation is a labelled theoretical planning estimate; confirm with manufacturer."
+    ]
+  },
+  {
+    "id": "ultra_wall_putty",
+    "name": "Ultra Wall Putty",
+    "subtitle": "White Cement Based Wall Putty",
+    "catalogue_pages": [
+      15
+    ],
+    "description": "White cement-based fine powder providing a smooth, lustrous white finishing base for concrete/cement plastered walls and ceilings. Prevents algae and fungus growth on walls and prepares surfaces for paint or distemper.",
+    "applications": [
+      "Finishing concrete and cement-plastered walls and ceilings",
+      "Smooth base coat before painting or distemper",
+      "Preventing algae and fungus growth on walls",
+      "Finishing base for paint or distemper on prepared cementitious surfaces"
+    ],
+    "suitable_surfaces": [
+      "Cement plaster",
+      "Concrete walls",
+      "Ceilings"
+    ],
+    "issue_matches": [
+      "plaster_peeling"
+    ],
+    "pack_sizes": [
+      {
+        "label": "10 kg pack",
+        "qty": 10.0,
+        "unit": "kg"
+      }
+    ],
+    "coverage_text": "Approx. 14 sq ft/kg (approx. 140 sq ft per 10 kg pack; min. 2 coats)",
+    "coverage_calculable": true,
+    "coverage_basis": "Documented approximate achievable coverage of 14 sq ft/kg -> 140 sq ft per 10 kg pack (min. 2 coats: 1st coat max 1.5 mm, 2nd coat max 1.0 mm). Coverage describes the specified thickness/system, not each additional coat. No arbitrary coat multiplier is applied. Actual yield varies with substrate and wastage.",
+    "coverage_sqft_per_pack_min": 140.0,
+    "coverage_sqft_per_pack_max": 140.0,
+    "default_pack_kg": 10.0,
+    "supports_coats": false,
+    "recommended_coats": 2,
+    "mixing_instructions": "Mix Ultra Wall Putty slowly with 35-40% water by volume. Mix vigorously for 5-10 minutes manually or with electric mixer to a lump-free uniform paste. Use within 2 hours of preparation.",
+    "application_method": "Clean dust/dirt and repair cracks/voids. Bring plastered/cementitious surface to a just-wet condition (avoid excess standing water). Apply minimum 2 coats (1st coat max 1.5 mm, 2nd coat max 1.0 mm). Wait 3+ days until completely dry before painting.",
+    "technical_specs": {
+      "Base": "White cement based fine powder",
+      "Water Mixing Ratio": "35-40% water by volume",
+      "Pot Life": "Use within 2 hours",
+      "Max Coat Thickness": "1st coat 1.5 mm; 2nd coat 1.0 mm",
+      "Paint Overcoat Wait": "3 or more days (when completely dry)"
+    },
+    "precautions_limitations": "Do not mix pigments/strainers into Ultra Wall Putty. Avoid over-wetting surface. Ensure putty is completely dry before painting.",
+    "storage_shelf_life": "1 year in original unopened package.",
+    "data_flags": []
+  },
+  {
+    "id": "ultra_rapid_plug",
+    "name": "Ultra Rapid Plug",
+    "subtitle": "Rapid Setting Cement-Based, Water-stopping Mortar",
+    "catalogue_pages": [
+      16,
+      17
+    ],
+    "description": "Single-component, chloride-free, rapid-setting cement-based water-stopping mortar powder. Initial set time is approximately 1 minute at 25 C for temporary emergency plugging of active water leaks.",
+    "applications": [
+      "Emergency plugging of active/running water leaks",
+      "Rapid temporary patching and plugging of pipes, basements, and foundations",
+      "Concrete and brick tunnel linings, sewage systems, and access chambers",
+      "Sealing leaking crack openings chased to approx. 20 mm square"
+    ],
+    "suitable_surfaces": [
+      "Concrete",
+      "Brick",
+      "Masonry",
+      "Concrete/brick pipe structures"
+    ],
+    "issue_matches": [
+      "water_cracks",
+      "seepage"
+    ],
+    "pack_sizes": [
+      {
+        "label": "Pre-bagged powder (pack weight Not available in catalogue)",
+        "qty": null,
+        "unit": "bag"
+      }
+    ],
+    "coverage_text": "Not available",
+    "coverage_calculable": false,
+    "coverage_basis": "Coverage and pack weight are not printed in the catalogue. Coverage describes the specified thickness/system, not each additional coat. No arbitrary coat multiplier is applied. Actual yield varies with substrate and wastage.",
+    "coverage_sqft_per_pack_min": null,
+    "coverage_sqft_per_pack_max": null,
+    "default_pack_kg": null,
+    "supports_coats": false,
+    "recommended_coats": 1,
+    "mixing_instructions": "Add clean water in proportion '0.18-0.20 of the Ultra Rapid Plug' (UNIT NOT SPECIFIED IN CATALOGUE). Mix to a stiff consistency using trowel or gloved hand; prepare only what can be placed within ~1 minute.",
+    "application_method": "Cut back patch areas to min. 15 mm depth (no feather-edges); for active leaks, chase crack openings to ~20 mm square undercut. Clean loose debris/grease. Trowel apply or hand-knead mixed mortar firmly in place; hold against running water until initial set (~1 min). Min. thickness 15 mm.",
+    "technical_specs": {
+      "Initial Set Time": "Approx. 1 min @ 25 C",
+      "Compressive Strength (2 hrs @ 20 C)": "5 N/mm2 (BS 6319 Pt 2: 1983)",
+      "Compressive Strength (28 days @ 20 C)": "25 N/mm2 (BS 6319 Pt 2: 1983)",
+      "Minimum Applied Thickness": "15 mm",
+      "Temperature Limits": "Do not apply at 1 C and falling; above 35 C store in shade & use cooler water (~20 C)"
+    },
+    "precautions_limitations": "Very fast set (~1 min)—mix small batches only. Wear gloved hand. Do not apply at 1 C and falling. Water proportion '0.18-0.20' lacks an explicit unit in the catalogue.",
+    "storage_shelf_life": "Shelf life not stated. When working above 35°C, store material in shade and use cooler mixing water down to 20°C.",
+    "data_flags": [
+      "Unclear mixing unit on page 17: Water quantity is printed as '0.18-0.20 of the Ultra Rapid Plug' without a clear unit (e.g., liters per kg or ratio by weight).",
+      "Coverage and pack size weight are missing in the catalogue (pages 16-17)."
+    ]
+  }
+]
