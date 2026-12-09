@@ -480,8 +480,8 @@ Refer to [`TEST_REPORT.md`](TEST_REPORT.md) for recorded test results and detail
 
 | Resource | Link |
 |----------|------|
-| 📦 GitHub Repository | [Add your public GitHub repository link](https://github.com/your-username/your-repo) |
-| 🌍 Live Application | [Add your public Streamlit application link](https://your-app.streamlit.app) |
+| 📦 GitHub Repository | https://github.com/HumaNisar-15/GharDoc_AI.git |
+| 🌍 Live Application | https://ghardoc-ai-final.streamlit.app/ |
 | 🎥 Demo Video | [Add your public YouTube demonstration link](https://youtube.com/your-video) |
 
 ---
@@ -496,7 +496,7 @@ AI-generated observations may not identify the exact underlying cause of a probl
 
 <div align="center">
   
-## 👥 Team
+## 👥 Team Members
 **Huma Nisar**, **Kaneez Fatima**, **Amina**
 
 </div>
