@@ -482,7 +482,7 @@ Refer to [`TEST_REPORT.md`](TEST_REPORT.md) for recorded test results and detail
 |----------|------|
 | 📦 GitHub Repository | https://github.com/HumaNisar-15/GharDoc_AI.git |
 | 🌍 Live Application | https://ghardoc-ai-final.streamlit.app/ |
-| 🎥 Demo Video | [Add your public YouTube demonstration link](https://youtube.com/your-video) |
+| 🎥 Demo Video | https://youtu.be/dJAiPOmlkSw?si=JnsiC3cqTCnXLWFr |
 
 ---
 
